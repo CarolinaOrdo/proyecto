@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad Informática</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- Pantalla de ingreso -->
+<div id="login">
+    <h2>Bienvenido</h2>
+    <p>Ingresa tu nombre</p>
+    <input type="text" id="nombreUsuario" placeholder="Tu nombre">
+    <button type="button" onclick="ingresar()">Ingresar</button>
+</div>
+
+<!-- Contenido principal -->
+<div id="contenido" style="display:none;">
+
+    <header>
+        <h1 id="bienvenida"></h1>
+    </header>
+
+    <nav>
+        <button type="button" onclick="mostrarSeccion('inicio')">Inicio</button>
+        <button type="button" onclick="mostrarSeccion('introduccion')">Introducción</button>
+        <button type="button" onclick="mostrarSeccion('peligros')">Peligros</button>
+        <button type="button" onclick="mostrarSeccion('juegos')">Juegos en línea</button>
+        <button type="button" onclick="mostrarSeccion('desinformacion')">Desinformación</button>
+        <button type="button" onclick="mostrarSeccion('consejos')">Consejos</button>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio" class="seccion">
+        <h2>Resumen Ejecutivo</h2>
+        <p>
+            Hoy en día el Internet forma parte de casi todo lo que hacemos: estudiar, comunicarnos,
+            jugar, ver videos o hacer tareas. Sin embargo, aunque parezca un lugar divertido y lleno
+            de cosas interesantes, también puede ser peligroso si no sabemos cómo usarlo de forma segura.
+            Muchos adolescentes entran a redes sociales o páginas sin darse cuenta de los riesgos que existen,
+            como el ciberacoso, los virus, el robo de información o hablar con personas desconocidas que pueden
+            tener malas intenciones.
+        </p>
+        <p>
+            Por eso, este proyecto llamado “Los peligros del Internet y la importancia de la seguridad informática
+            en los adolescentes” busca enseñar y crear conciencia sobre los riesgos que hay en la red, pero también
+            sobre cómo protegernos. La idea es que los jóvenes aprendamos a usar Internet con responsabilidad y sin
+            caer en trampas digitales.
+        </p>
+        <p>
+            Para hacerlo más interesante, vamos a crear una página web educativa donde se expliquen, de forma clara
+            y divertida, los principales peligros del Internet. Esta web tendrá secciones con ejemplos reales,
+            consejos prácticos, imágenes llamativas y tips para mantenernos seguros en línea, como aprender a
+            reconocer mensajes falsos, crear contraseñas seguras o cuidar la información que compartimos.
+            Además, este proyecto nos servirá para aplicar los conocimientos de informática, como el uso de HTML,
+            CSS y JavaScript, al momento de diseñar la página web.
+        </p>
+    </section>
+
+    <!-- INTRODUCCIÓN -->
+    <section id="introduccion" class="seccion">
+        <h2>Introducción</h2>
+        <p>
+            En las clases de Informática nos hemos dado cuenta de que muchos compañeros usan Internet todos los días
+            sin pensar realmente en los riesgos que puede tener. Casi todos pasamos horas conectados, ya sea viendo
+            videos, haciendo tareas, jugando en línea o usando redes sociales.
+        </p>
+        <p>
+            Sin embargo, no siempre somos conscientes de que también existen muchos peligros escondidos, como virus,
+            estafas, personas falsas o páginas que pueden robar nuestra información personal. Estos problemas pueden
+            parecer lejanos, pero en realidad suceden más seguido de lo que pensamos.
+        </p>
+    </section>
+
+    <!-- PELIGROS -->
+    <section id="peligros" class="seccion">
+        <h2>Peligros en redes sociales</h2>
+        <p><strong>Grooming y acoso en línea</strong></p>
+        <ul>
+            <li>Los agresores pueden hacerse pasar por personas de la misma edad.</li>
+            <li>Pueden pedir fotos íntimas o proponer encuentros presenciales.</li>
+            <li>Muchos adolescentes no reconocen las señales de alerta.</li>
+        </ul>
+
+        <p><strong>Ciberacoso</strong></p>
+        <ul>
+            <li>Mensajes ofensivos, rumores y difusión de información privada.</li>
+            <li>Puede generar ansiedad, depresión y baja autoestima.</li>
+        </ul>
+
+        <p><strong>Exposición a contenido inadecuado</strong></p>
+        <ul>
+            <li>Material violento o sexual puede afectar el desarrollo emocional.</li>
+            <li>Normaliza comportamientos dañinos.</li>
+        </ul>
+
+        <p><strong>Phishing y estafas</strong></p>
+        <ul>
+            <li>Mensajes falsos que buscan robar datos personales.</li>
+            <li>Premios o trabajos falsos.</li>
+        </ul>
+
+        <p><strong>Adicción y salud</strong></p>
+        <ul>
+            <li>Alteración del sueño y bajo rendimiento académico.</li>
+            <li>Aislamiento social.</li>
+        </ul>
+    </section>
+
+    <!-- JUEGOS -->
+    <section id="juegos" class="seccion">
+        <h2>Riesgos asociados a juegos en línea</h2>
+        <ul>
+            <li>Contacto con desconocidos.</li>
+            <li>Adicción a videojuegos.</li>
+            <li>Compras no autorizadas.</li>
+            <li>Descarga de programas maliciosos.</li>
+        </ul>
+    </section>
+
+    <!-- DESINFORMACIÓN -->
+    <section id="desinformacion" class="seccion">
+        <h2>Falsas noticias y desinformación</h2>
+        <ul>
+            <li>Dificultad para distinguir información falsa.</li>
+            <li>Manipulación de emociones.</li>
+            <li>Difusión de rumores.</li>
+        </ul>
+    </section>
+
+    <!-- CONSEJOS -->
+    <section id="consejos" class="seccion">
+        <h2>Consejos de seguridad</h2>
+        <ul>
+            <li>No compartas contraseñas.</li>
+            <li>Configura privacidad.</li>
+            <li>No aceptes desconocidos.</li>
+            <li>Verifica información.</li>
+            <li>Habla con adultos de confianza.</li>
+            <li>Usa contraseñas seguras y autenticación en dos pasos.</li>
+        </ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
